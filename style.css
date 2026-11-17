@@ -1,0 +1,256 @@
+/* Basic setup */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    color: #494354;
+    line-height: 1.7;
+    background-color: #fffaf3;
+}
+/* Hero section */
+.hero-section{
+    min-height: 500px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #fff2df;
+}
+.hero-content{
+    flex: 1;
+    max-width: 600px;
+}
+.hero-content h1{
+    font-size: 42px;
+    line-height: 1.3;
+    color: #655078;
+    margin-bottom: 20px;
+}
+.hero-content p{
+    font-size: 17px;
+}
+/* hero image */
+.hero-image img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 12px;
+    background-color: #eadcf5;
+}
+/* topic image */
+.section-image img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 35px;
+    padding: 10px;
+    background-color: #f8dfe9;
+}
+/* common topic sections*/
+.learning-section,
+.confidence-section,
+.positive-section,
+.conclusion-section{
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.section-content{
+    flex: 1;
+    min-width: 0;
+    max-width: 600px;
+    overflow-wrap: break-word;
+}
+.section-content h2{
+    font-size: 30px;
+    color: #655078;
+    margin-bottom: 18px;
+}
+.section-content p{
+    font-size: 16px;
+}
+.section-image{
+    flex: 1;
+    min-width: 0;
+    min-height: 230px;
+    max-width: 300px;
+    background-color: #ffffff;
+    border-radius: 35px;
+}
+.section-image img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 35px;
+    padding: 10px;
+    background-color: #f8dfe9;
+}
+/* different ackgrounds */
+.learning-section{
+    background-color: #eee4f8;
+}
+.confidence-section{
+    background-color: #fde8ef;
+}
+.positive-section{
+    background-color: #e9f1e8;
+}
+.conclusion-section{
+    background-color: #fff0dc;
+}
+/*footer*/
+.footer{
+    background-color: #655078;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+.footer p{
+    margin: 5px;
+}
+/* Mobile Responsive*/
+@media(max-width:768px){
+.hero-section,
+.learning-section,
+.confidence-section,
+.positive-section,
+.conclusion-section{
+    flex-direction: column;
+    padding: 45px 7%;
+    text-align: center;
+}
+.hero-content h1{
+    font-size: 30px;
+}
+.section-content h2{
+    font-size: 25px;
+}
+.hero-image,
+.section-content
+.section-image{
+    width: 100%;
+    min-height: 200px;
+}
+}
+/* Understanding- Improvement-Manners Sections  */
+.understanding-section,
+.improvement-section,
+.manners-section{
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.understanding-section{
+     background-color: #eee4f8;
+}
+.improvement-section{
+    background-color: #fde8ef;
+}
+.manners-section{
+    background-color: #fff0dc;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+    .understanding-section,
+    .improvement-section,
+    .manners-section{
+        flex-direction: column;
+        padding: 45px 7%;
+        text-align: center;
+    }
+}
+/* Header */
+.site-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 8%;
+    background-color: #fffaf3;
+    box-shadow: 0 3px 12px rgba(101, 80, 120, 0.10);
+}
+/*Logo*/
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo-icon{
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eadcf5;
+    color: #655078;
+    border-radius: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.logo-text h2{
+    color: #655078;
+    font-size: 21px;
+}
+.logo-text p{
+    color: #a18bad;
+    font-size: 12px;
+}
+/*Navigation*/
+.navbar{
+    display: flex;
+    gap: 25px;
+}
+.navbar a{
+    text-decoration: none;
+    color: #655078;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.navbar a:hover{
+    color: #d68ba8;
+}
+/*Header Reaponsive */
+@media(max-width:768px){
+    .site-header{
+        flex-direction: column;
+        gap: 18px;
+    }
+    .navbar{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+.hero-image img{
+    border-radius: 50%;
+}
+.understanding-section,.section-image img{
+    border-radius: 35px 10px 35px 10px;
+}
+.improvement-section, .section-image img{
+    border-radius: 50%;
+}
+.manners-section, .section-image img{
+    border-radius: 50% 50% 15px 15px;
+}
+.learning-section, .section-image img{
+    border-radius: 50%;
+}
+.confidence-section, .section-image img{
+    border-radius: 30px 50px 30px 50px;
+}
+.positive-section, .section-image img{
+    border-radius: 50%;
+}
+.conclusion-section, .section-image img{
+    border-radius: 50%;
+}
