@@ -254,3 +254,99 @@ body{
 .conclusion-section, .section-image img{
     border-radius: 50%;
 }
+/* contact section */
+
+.contact-section{
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #f3eafa;
+}
+.contact-section h2{
+    font-size: 30px;
+    color: #655078;
+    margin-bottom: 18px;
+}
+.contact-section p{
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+.contact-links{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.contact-links a{
+    text-decoration: none;
+    color: white;
+    background-color: #8b6b9c;
+    padding: 12px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+.contact-links a:hover{
+    background-color: #655078;
+    transform: translateY(-8px);
+}
+/* Research Section */
+.research-section{
+    padding: 75px 8%;
+    background-color: #e9f1e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.research-section .section-content{
+    max-width: 850px;
+}
+
+.research-section h2{
+    color: #655078;
+    margin-bottom: 18px;
+}
+
+.research-section h3{
+    color: #655078;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.research-section p{
+    margin-bottom: 15px;
+}
+
+.research-section a{
+    color: #655078;
+    text-decoration: underline;
+}
+
+.research-section a:hover{
+    color: #d68ba8;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .research-section{
+        padding: 45px 7%;
+        text-align: center;
+    }
+}
+/* Contact Section Mobile Responsive */
+@media(max-width:768px){
+    .contact-section{
+        padding: 45px 7%;
+    }
+
+    .contact-section h2{
+        font-size: 25px;
+    }
+
+    .contact-links{
+        gap: 12px;
+    }
+
+    .contact-links a{
+        padding: 10px 18px;
+    }
+}
